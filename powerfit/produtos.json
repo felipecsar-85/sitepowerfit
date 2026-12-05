@@ -1,0 +1,6 @@
+[
+  { "id": 1, "nome": "Whey Protein", "descricao": "Suplemento de proteína.", "preco": 99.90, "categoria": "Proteínas", "imagem": "imagens/71gVk86GWDL.webp" },
+  { "id": 2, "nome": "Creatina", "descricao": "Suplemento para complementar sua rotina.", "preco": 79.90, "categoria": "Performance", "imagem": "imagens/D_Q_NP_2X_716663-MLA99599672360_122025-E.webp" },
+  { "id": 3, "nome": "Pré-treino", "descricao": "Produto para sua rotina de exercícios.", "preco": 89.90, "categoria": "Performance", "imagem": "imagens/diabo_verde_pre_workout_150g_sabor_energtico_1_20250917143909_99b22eec5bd0.webp" },
+  { "id": 4, "nome": "Multivitamínico", "descricao": "Suplemento de vitaminas e minerais.", "preco": 59.90, "categoria": "Saúde", "imagem": "imagens/61sUXm5SzwL.webp" }
+]

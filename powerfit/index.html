@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PowerFit Supplements</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a href="index.html" class="logo">POWERFIT</a>
+    <nav>
+      <a href="index.html" class="ativo">Início</a>
+      <a href="produtos.html" >Produtos</a>
+      <a href="contato.html" >Contato</a>
+    </nav>
+    <button id="abrir-carrinho" class="btn btn-pequeno">Carrinho (<span id="contador">0</span>)</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <h1>SUPERE SEUS LIMITES</h1>
+        <p>Encontre os suplementos ideais para acompanhar sua jornada fitness.</p>
+        <a href="produtos.html" class="btn">CONHECER PRODUTOS</a>
+      </div>
+    </section>
+  </main>
+  <aside id="carrinho" class="carrinho">
+    <div class="carrinho-topo"><h3>Seu carrinho</h3><button id="fechar-carrinho" aria-label="Fechar">✕</button></div>
+    <ul id="itens-carrinho"></ul>
+    <p class="total">Total: <strong id="total">R$ 0,00</strong></p>
+    <button id="finalizar-compra" class="btn">Finalizar compra</button>
+    <button id="limpar-carrinho" class="btn btn-pequeno">Limpar carrinho</button>
+  </aside>
+  <div id="aviso"></div>
+  <script src="jquery.min.js"></script>
+  <script src="carrinho.js"></script>
+</body>
+</html>

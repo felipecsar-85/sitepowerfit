@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato | PowerFit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a href="index.html" class="logo">POWERFIT</a>
+    <nav>
+      <a href="index.html" >Início</a>
+      <a href="produtos.html" >Produtos</a>
+      <a href="contato.html" class="ativo">Contato</a>
+    </nav>
+    <button id="abrir-carrinho" class="btn btn-pequeno">Carrinho (<span id="contador">0</span>)</button>
+  </header>
+  <main class="pagina">
+    <h2 class="titulo-secao">CONTATO</h2>
+    <section class="info-contato">
+      <div class="info-item"><h3>Endereço</h3><p>Rua da Academia, 100<br>Guarulhos - SP</p></div>
+      <div class="info-item"><h3>Telefone</h3><p>(11) 99999-0000</p></div>
+      <div class="info-item"><h3>E-mail</h3><p>contato@powerfit.com</p></div>
+    </section>
+    <h2 class="titulo-secao titulo-form">ENVIE SUA MENSAGEM</h2>
+    <form class="form-contato" id="form-contato" novalidate>
+      <div class="campo"><input type="text" id="nome" placeholder="Seu nome"><small class="erro"></small></div>
+      <div class="campo"><input type="email" id="email" placeholder="Seu e-mail"><small class="erro"></small></div>
+      <div class="campo"><input type="email" id="email2" placeholder="Confirme seu e-mail"><small class="erro"></small></div>
+      <div class="campo">
+        <select id="assunto">
+          <option value="">Selecione o assunto</option>
+          <option>Dúvida sobre produto</option>
+          <option>Pedido</option>
+          <option>Sugestão</option>
+          <option>Outro</option>
+        </select><small class="erro"></small>
+      </div>
+      <div class="campo"><textarea id="mensagem" rows="5" maxlength="300" placeholder="Sua mensagem (mín. 10 caracteres)"></textarea>
+        <small class="contador"><span id="qtd-caracteres">0</span>/300</small><small class="erro"></small></div>
+      <button type="submit" class="btn">ENVIAR</button>
+      <p id="msg-contato"></p>
+    </form>
+  </main>
+  <aside id="carrinho" class="carrinho">
+    <div class="carrinho-topo"><h3>Seu carrinho</h3><button id="fechar-carrinho" aria-label="Fechar">✕</button></div>
+    <ul id="itens-carrinho"></ul>
+    <p class="total">Total: <strong id="total">R$ 0,00</strong></p>
+    <button id="finalizar-compra" class="btn">Finalizar compra</button>
+    <button id="limpar-carrinho" class="btn btn-pequeno">Limpar carrinho</button>
+  </aside>
+  <div id="aviso"></div>
+  <script src="jquery.min.js"></script>
+  <script src="carrinho.js"></script>
+  <script src="contato.js"></script>
+</body>
+</html>

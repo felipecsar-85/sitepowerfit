@@ -1,4 +1,4 @@
-FitPower Academia
+PowerFit Academia
 
 Nome:Felipe
 

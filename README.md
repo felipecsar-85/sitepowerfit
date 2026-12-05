@@ -14,7 +14,7 @@ Objetivo: Desenvolver um site responsivo que apresente a academia, suas modalida
 
 Objetivos específicos
 Apresentar a academia de forma moderna e atrativa.
-Divulgar modalidades, planos e valores.
+Divulgar produtos baratos
 Facilitar o contato por meio de formulário e redes sociais.
 Oferecer boa experiência em computadores, tablets e celulares.
 2. Integrantes e Turma
@@ -34,14 +34,12 @@ JavaScript: interações e validação de formulário.
 Git e GitHub: versionamento e trabalho em equipe.
 Visual Studio Code: editor de código.
 Figma (opcional): protótipo do layout.
-4. Funcionalidades
-Página inicial (Home) com banner e chamada para matrícula.
-Seção Sobre a academia.
-Seção Modalidades (musculação, funcional, spinning, dança, etc.).
-Seção Planos e valores.
-Quadro de horários das aulas.
-Galeria de fotos da estrutura.
-Formulário de contato e matrícula com validação.
+
+5. Funcionalidades
+Página inicial (Home) com banner.
+Seção sobre conhecer os produtos.
+Seção de produtos 
+Formulário de contato.
 Menu de navegação fixo e responsivo.
 Links para redes sociais e WhatsApp.
 Layout adaptável a diferentes tamanhos de tela.

@@ -6,9 +6,9 @@ Site institucional para academia, com apresentação de modalidades, planos, hor
 
 1. Sobre o Projeto
 
-Nome do projeto: FitPower Academia
+Nome do projeto: PowerFit Academia
 
-Tema: Site institucional de uma academia de musculação e treinos funcionais.
+Tema: Site institucional de uma academia de musculação e compras de produto de academia
 
 Objetivo: Desenvolver um site responsivo que apresente a academia, suas modalidades, planos e estrutura, facilitando o contato e a captação de novos alunos.
 

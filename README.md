@@ -45,20 +45,7 @@ Formulário de contato e matrícula com validação.
 Menu de navegação fixo e responsivo.
 Links para redes sociais e WhatsApp.
 Layout adaptável a diferentes tamanhos de tela.
-5. Como Executar
-Pré-requisitos
-Um navegador atualizado (Chrome, Firefox, Edge, etc.).
-Opcional: Git e Visual Studio Code.
-Passo a passo
-Clone o repositório:
-bash
-git clone https://github.com/SEU-USUARIO/fitpower-academia.git
-Acesse a pasta do projeto:
-bash
-cd fitpower-academia
-Abra o site de uma destas formas:
-Dê um duplo clique no arquivo index.html.
-No VS Code, clique com o botão direito em index.html e escolha Open with Live Server.
+
 Estrutura de pastas
 fitpower-academia/
 ├── index.html
